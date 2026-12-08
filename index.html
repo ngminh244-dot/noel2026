@@ -71,6 +71,7 @@ button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid
 .stop .dot svg{width:26px;height:26px}
 .stop b{display:block;font-size:12px;margin-top:5px;line-height:1.2}
 .stop small{display:block;font-size:10.5px;color:var(--soft);font-weight:600}
+.rmd{display:flex;gap:12px;align-items:center;background:#fff1c9;color:#7a4a00;border-radius:20px;padding:14px 16px;text-decoration:none;box-shadow:0 6px 18px -12px rgba(140,90,0,.4)}.rmd svg{width:30px;height:30px;flex:none}.rmd b{display:block;font-size:14px}.rmd small{display:block;font-size:12px;opacity:.85;margin-top:2px;line-height:1.4}
 .sec{display:flex;justify-content:space-between;align-items:baseline;margin:16px 2px 8px}
 .sec h3{margin:0;font:800 19px/1.2 "Baloo 2",sans-serif}
 .sec a,.sec button{font-size:12.5px;font-weight:700;color:var(--berry);text-decoration:none}
@@ -120,6 +121,8 @@ button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid
  <ul class="ov" id="ov"></ul>
  <div class="sec"><h3>Cần làm sớm</h3><a href="#can-lam">Tất cả</a></div>
  <ul class="ur" id="ur"></ul>
+ <div class="sec"><h3>Nhắc giờ trên điện thoại</h3></div>
+ <a class="rmd" href="lich-trinh.ics" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span><b>Thêm lịch trình vào app Lịch</b><small>Điện thoại sẽ báo trước 10 phút mỗi điểm đến, kể cả khi không mở app hay mất mạng.</small></span></a>
  <p class="note">Không có bữa sáng ở khách sạn Cáp Nhĩ Tân và Bắc Kinh, lịch đã xếp sẵn chỗ ăn sáng. Ở Trung Quốc mang hộ chiếu theo người mỗi ngày.</p>
 </main>
 
@@ -437,16 +440,36 @@ const WI={clear:'<circle cx="18" cy="18" r="7" fill="#ffd36e"/><g stroke="#ffc23
  cloudy:'<path d="M9 28h18a6 6 0 0 0 0-12 8 8 0 0 0-15.4 2.4A4.8 4.8 0 0 0 9 28z" fill="#cfd8e6"/>',
  drizzle:'<path d="M9 22h18a6 6 0 0 0 0-12 8 8 0 0 0-15.4 2.4A4.8 4.8 0 0 0 9 22z" fill="#cfd8e6"/><g stroke="#7fb0e8" stroke-width="2.2" stroke-linecap="round"><path d="M13 26l-1 3M20 26l-1 3"/></g>',
  rain:'<path d="M9 22h18a6 6 0 0 0 0-12 8 8 0 0 0-15.4 2.4A4.8 4.8 0 0 0 9 22z" fill="#b9c6d9"/><g stroke="#5f9be0" stroke-width="2.4" stroke-linecap="round"><path d="M12 26l-2 5M19 26l-2 5M26 26l-2 5"/></g>',
+ snow:'<path d="M9 22h18a6 6 0 0 0 0-12 8 8 0 0 0-15.4 2.4A4.8 4.8 0 0 0 9 22z" fill="#cfd8e6"/><g fill="#8fbbe8"><circle cx="12" cy="27" r="1.8"/><circle cx="18" cy="30" r="1.8"/><circle cx="24" cy="27" r="1.8"/><circle cx="15" cy="33" r="1.5"/><circle cx="22" cy="33" r="1.5"/></g>',
  heavy_rain:'<path d="M9 22h18a6 6 0 0 0 0-12 8 8 0 0 0-15.4 2.4A4.8 4.8 0 0 0 9 22z" fill="#a3b2c9"/><g stroke="#4a86c9" stroke-width="2.6" stroke-linecap="round"><path d="M11 25l-3 7M17 25l-3 7M23 25l-3 7M29 25l-3 7"/></g>'};
-const WT={clear:"Nắng, trời quang",partly_cloudy:"Ít mây",cloudy:"Nhiều mây",drizzle:"Mưa phùn",rain:"Có mưa",heavy_rain:"Mưa to"};
+const WT={clear:"Nắng, trời quang",partly_cloudy:"Ít mây",cloudy:"Nhiều mây",drizzle:"Mưa phùn",rain:"Có mưa",heavy_rain:"Mưa to",snow:"Có tuyết"};
 const wic=c=>`<svg viewBox="0 0 36 36" aria-hidden="true">${WI[c]||WI.cloudy}</svg>`;
 const TIP={hrb:["Cáp Nhĩ Tân","Rất lạnh. Mặc 3 lớp: giữ nhiệt, len, áo phao dài. Mũ che tai, găng 2 lớp, giày đế chống trượt. Pin điện thoại tụt rất nhanh, để sát người."],ybl:["Yabuli","Lạnh và gió hơn trên núi. Mặc như Cáp Nhĩ Tân, thêm quần chống nước và kính râm vì tuyết chói."],bj:["Bắc Kinh","Lạnh khô, quanh 0°C ban ngày. Áo phao và giữ nhiệt là đủ. Mang son dưỡng, kem dưỡng ẩm."],hk:["Hồng Kông","Mát, như mùa thu. Áo thun với áo khoác mỏng. Mang ô gấp, dự báo có vài ngày mưa."]};
 const T={"10/12":"hrb","11/12":"ybl","12/12":"hrb","13/12":"bj","14/12":"bj","15/12":"bj","16/12":"hk","17/12":"hk","18/12":"hk"};
 const r1=x=>Math.round(x);
+
+/* thời tiết trực tiếp từ Open-Meteo */
+const WXL={hrb:[45.77,126.62],ybl:[44.77,128.45],bj:[39.90,116.40],hk:[22.28,114.17]};
+const wmo=c=>c<=1?"clear":c==2?"partly_cloudy":c<=48?"cloudy":c<=57?"drizzle":c<=63||c==66||c==80||c==81?"rain":c<=67||c==82||c>=95?"heavy_rain":c<=77||c==85||c==86?"snow":"cloudy";
+(function(){const sv=st("wx");if(sv&&sv.wx&&sv.ts>(D.wxTs||0)){D.wx=sv.wx;D.wxAt=sv.at;D.wxTs=sv.ts}})();
+async function liveWx(force){
+ const sv=st("wx");if(!force&&sv&&Date.now()-sv.ts<30*60e3)return;
+ if(!navigator.onLine)return;
+ const K=Object.keys(WXL);
+ const u="https://api.open-meteo.com/v1/forecast?latitude="+K.map(k=>WXL[k][0]).join(",")+"&longitude="+K.map(k=>WXL[k][1]).join(",")+"&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_gusts_10m_max&timezone=Asia%2FShanghai&forecast_days=16";
+ try{const r=await fetch(u,{cache:"no-store"});if(!r.ok)return;let j=await r.json();if(!Array.isArray(j))j=[j];
+  const wx={};K.forEach((k,i)=>{const d=j[i].daily;wx[k]=d.time.map((t,n)=>({d:t,hi:d.temperature_2m_max[n],lo:d.temperature_2m_min[n],c:wmo(d.weather_code[n]),p:d.precipitation_probability_max[n]||0,g:Math.round(d.wind_gusts_10m_max[n]||0)})).filter(x=>x.d>="2026-12-08"&&x.d<="2026-12-31")});
+  const n=new Date(),at=`${n.getHours().toString().padStart(2,"0")}:${n.getMinutes().toString().padStart(2,"0")} ngày ${n.getDate()}/${n.getMonth()+1}`;
+  D.wx=wx;D.wxAt=at;D.wxTs=Date.now();st("wx",{wx,at,ts:D.wxTs});
+  if(view==="wx")weather();
+ }catch(e){}
+}
 function weather(){
- $("wxn").textContent=`Dự báo cập nhật ${D.wxAt}, có tới ngày 15/12. Ngày càng xa thì càng dễ đổi. Nhắn mình để cập nhật lại sát ngày đi.`;
+ { const last=["hrb","ybl","bj","hk"].map(k=>(D.wx[k]||[]).at(-1)?.d||"").sort()[0];const ld=last?(+last.slice(8))+"/"+(+last.slice(5,7)):"";
+ $("wxn").innerHTML=`Dự báo cập nhật lúc ${esc(D.wxAt)}${ld?`, có tới ngày ${ld}`:""}. App tự lấy dự báo mới mỗi khi mở có mạng. <a href="#" id="wxr" style="color:#d6457a;font-weight:700">Cập nhật ngay</a>`;
+ $("wxr").onclick=e=>{e.preventDefault();$("wxr").textContent="Đang cập nhật…";liveWx(true).then(()=>{if($("wxr"))$("wxr").textContent="Cập nhật ngay"})}; }
  $("wxd").innerHTML=D.days.map(d=>{const [wd,dt]=d.d.split(" ");const k=T[dt];const iso="2026-12-"+dt.split("/")[0].padStart(2,"0");const w=(D.wx[k]||[]).find(x=>x.d===iso);
-  return `<div class="wd"><div class="stub" style="${pst(k)}"><small>${esc(wd)}</small><b>${esc(dt.split("/")[0])}</b></div>${w?wic(w.c):`<svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="12" fill="#f3eaea"/><path d="M15 15a3 3 0 1 1 4 3c-1 .5-1 1-1 2.5M18 24v.5" stroke="#b9a5ad" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>`}<div><b>${esc(TIP[k][0])}</b><span>${w?`${WT[w.c]||""}${w.p?` · mưa/tuyết ${w.p}%`:""} · gió giật ${w.g} km/h`:`Chưa có dự báo. Ngày 15/12 dự báo ${r1(D.wx[k].at(-1).lo)}–${r1(D.wx[k].at(-1).hi)}°C`}</span></div><div class="tp">${w?`<b style="color:${INK[k]}">${r1(w.hi)}°</b><span>${r1(w.lo)}°</span>`:`<span>–</span>`}</div></div>`}).join("");
+  return `<div class="wd"><div class="stub" style="${pst(k)}"><small>${esc(wd)}</small><b>${esc(dt.split("/")[0])}</b></div>${w?wic(w.c):`<svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="12" fill="#f3eaea"/><path d="M15 15a3 3 0 1 1 4 3c-1 .5-1 1-1 2.5M18 24v.5" stroke="#b9a5ad" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>`}<div><b>${esc(TIP[k][0])}</b><span>${w?`${WT[w.c]||""}${w.p?` · mưa/tuyết ${w.p}%`:""} · gió giật ${w.g} km/h`:`Chưa có dự báo cho ngày này. Gần ngày đi app sẽ tự cập nhật.`}</span></div><div class="tp">${w?`<b style="color:${INK[k]}">${r1(w.hi)}°</b><span>${r1(w.lo)}°</span>`:`<span>–</span>`}</div></div>`}).join("");
  $("wxc").innerHTML=["hrb","ybl","bj","hk"].map(k=>{const L=D.wx[k];const M=L.filter(x=>T[x.d.slice(8).replace(/^0/,"")+"/12"]===k);const S=M.length?M:L;const hi=Math.max(...S.map(x=>x.hi)),lo=Math.min(...S.map(x=>x.lo));
   return `<section class="cty" style="background:${CP[k]}"><h3 style="color:${INK[k]}">${TIP[k][0]}<small>${r1(lo)}° đến ${r1(hi)}°</small></h3><p>${esc(TIP[k][1])}</p><div class="strip">${L.map(x=>{const dd=x.d.slice(8).replace(/^0/,"")+"/12";return `<div class="${T[dd]===k?"on":""}"><span>${dd}</span>${wic(x.c)}<b>${r1(x.hi)}°</b><span>${r1(x.lo)}°</span></div>`}).join("")}</div></section>`}).join("")+`<p class="wxn" style="margin-top:6px">Ô có viền là ngày các bạn ở thành phố đó.</p>`;
 }
@@ -466,6 +489,7 @@ function route(){
  if(!(view==="lich"&&document.querySelector(".day[open]")&&history.state==="go"))window.scrollTo(0,0);
 }
 addEventListener("hashchange",route);route();
+liveWx();addEventListener("online",()=>liveWx());document.addEventListener("visibilitychange",()=>{if(!document.hidden)liveWx()});
 }
 </script>
 <script>if("serviceWorker" in navigator){addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))}</script>
