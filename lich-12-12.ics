@@ -1,0 +1,267 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//chuyen-di-12//noel2026//VI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chuyến đi tháng 12
+BEGIN:VEVENT
+UID:noel2026-12-0@ngminh244-dot.github.io
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
+DTSTART:20261212T000000Z
+DTEND:20261212T004000Z
+SUMMARY:Thức dậy\, mặc ấm 3 lớp\, sạc đầy điện thoại 
+ và pin dự phòng.
+DESCRIPTION:Thức dậy\, mặc ấm 3 lớp\, sạc đầy điện tho
+ ại và pin dự phòng.\nĂn: Ăn sáng nhẹ ở khách sạn hoặc 
+ cửa hàng tiện lợi gần đó\nLưu ý: Trời lạnh làm pin t
+ ụt rất nhanh: để điện thoại và pin dự phòng trong túi 
+ áo trong.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Thức dậy\, mặc ấm 3 lớp\, sạc đầy điện tho
+ ại và pin dự phòng.
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:noel2026-12-1@ngminh244-dot.github.io
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
+DTSTART:20261212T004000Z
+DTEND:20261212T010000Z
+SUMMARY:Đi taxi hoặc Didi từ khách sạn tới Nhà thờ Sophia\, 
+ khoảng 10 phút.
+DESCRIPTION:Đi taxi hoặc Didi từ khách sạn tới Nhà thờ Sophi
+ a (圣索菲亚大教堂)\, khoảng 10 phút.\nLưu ý: Đọc cho tài
+  xế: 圣索菲亚大教堂.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Đi taxi hoặc Didi từ khách sạn tới Nhà thờ Sophi
+ a\, khoảng 10 phút.
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:noel2026-12-2@ngminh244-dot.github.io
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
+DTSTART:20261212T010000Z
+DTEND:20261212T014500Z
+SUMMARY:Chụp ảnh Nhà thờ Sophia: mặt tiền từ quảng trườ
+ ng\, góc chéo qua…
+DESCRIPTION:Chụp ảnh Nhà thờ Sophia: mặt tiền từ quảng tr
+ ường\, góc chéo qua hàng cây phủ tuyết\, ảnh với đàn ch
+ im bồ câu.\nLưu ý: MỐC GIỜ: có mặt lúc 09:00\, buổi sáng
+  còn vắng\, nắng chiếu lên mặt tiền.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chụp ảnh Nhà thờ Sophia: mặt tiền từ quảng tr
+ ường\, góc chéo qua…
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:noel2026-12-3@ngminh244-dot.github.io
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
+DTSTART:20261212T014500Z
+DTEND:20261212T021500Z
+SUMMARY:Đi taxi sang Công viên Âm nhạc Quần Lực\, khoảng 10 k
+ m\, 25 đến 30 phút.
+DESCRIPTION:Đi taxi sang Công viên Âm nhạc Quần Lực (群力音
+ 乐公园)\, khoảng 10 km\, 25 đến 30 phút.\nLưu ý: Đọc cho t
+ ài xế: 群力音乐公园 大雪人.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Đi taxi sang Công viên Âm nhạc Quần Lực\, khoảng 
+ 10 km\, 25 đến 30 phút.
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:noel2026-12-4@ngminh244-dot.github.io
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
+DTSTART:20261212T021500Z
+DTEND:20261212T030000Z
+SUMMARY:Chụp ảnh người tuyết khổng lồ ở Công viên Âm nh
+ ạc: mũ đỏ\, khăn đỏ\,…
+DESCRIPTION:Chụp ảnh người tuyết khổng lồ ở Công viên Â
+ m nhạc (大雪人): mũ đỏ\, khăn đỏ\, cao khoảng 19 m.\nLưu
+  ý: CHƯA CHẮC ĐÃ XONG: mùa trước người tuyết xong phần 
+ thân ngày 15/12\, ngày 12/12 có thể vẫn đang đắp.\nTối 11/
+ 12 xem ảnh mới trên Xiaohongshu (搜: 音乐公园 大雪人). Chư
+ a xong thì bỏ điểm này\, đi thẳng phố Trung Ương và chụ
+ p lâu hơn ở Sophia.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chụp ảnh người tuyết khổng lồ ở Công viên Â
+ m nhạc: mũ đỏ\, khăn đỏ\,…
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:noel2026-12-5@ngminh244-dot.github.io
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
+DTSTART:20261212T030000Z
+DTEND:20261212T033000Z
+SUMMARY:Đi taxi về phố Trung Ương\, khoảng 10 km\, 30 phút.
+DESCRIPTION:Đi taxi về phố Trung Ương (中央大街)\, khoảng 10
+  km\, 30 phút.\nLưu ý: Đọc cho tài xế: 中央大街.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Đi taxi về phố Trung Ương\, khoảng 10 km\, 30 phút.
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:noel2026-12-6@ngminh244-dot.github.io
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
+DTSTART:20261212T033000Z
+DTEND:20261212T043000Z
+SUMMARY:Ăn trưa trên phố Trung Ương: nhà hàng Nga Hoa Mai hoặc
+  quán bất kỳ…
+DESCRIPTION:Ăn trưa trên phố Trung Ương: nhà hàng Nga Hoa Mai (
+ 华梅西餐厅) hoặc quán bất kỳ gần đó.\nĂn: Súp củ d
+ ền\, bò hầm nồi đất\, cá hồi chiên\; kem que Madier (马
+ 迭尔冰棍)\nLưu ý: Hoa Mai rất đông giờ trưa: tới trước
+  11:45\, đông thì đổi quán gần đó.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ăn trưa trên phố Trung Ương: nhà hàng Nga Hoa Mai ho
+ ặc quán bất kỳ…
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:noel2026-12-7@ngminh244-dot.github.io
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
+DTSTART:20261212T043000Z
+DTEND:20261212T051500Z
+SUMMARY:Chụp ảnh phố Trung Ương: đường lát đá\, các tòa 
+ nhà kiểu châu Âu\,…
+DESCRIPTION:Chụp ảnh phố Trung Ương: đường lát đá\, các t
+ òa nhà kiểu châu Âu\, cửa tiệm Thu Lâm.\nLưu ý: Mỗi đi
+ ểm 30 đến 45 phút. Ghé quán cà phê làm ấm tay chân giữa 
+ các lượt chụp.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chụp ảnh phố Trung Ương: đường lát đá\, các t
+ òa nhà kiểu châu Âu\,…
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:noel2026-12-8@ngminh244-dot.github.io
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
+DTSTART:20261212T051500Z
+DTEND:20261212T063000Z
+SUMMARY:Chụp tiếp đầu phía bắc phố Trung Ương và Tháp ph
+ òng lũ bên bờ sông…
+DESCRIPTION:Chụp tiếp đầu phía bắc phố Trung Ương và Tháp
+  phòng lũ (防洪纪念塔) bên bờ sông Tùng Hoa đóng băng.\n
+ Ăn: Cà phê\, trà nóng
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chụp tiếp đầu phía bắc phố Trung Ương và Tháp
+  phòng lũ bên bờ sông…
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:noel2026-12-9@ngminh244-dot.github.io
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
+DTSTART:20261212T063000Z
+DTEND:20261212T071000Z
+SUMMARY:Về khách sạn nghỉ\, sạc pin\, mặc thêm lớp cho bu
+ ổi hoàng hôn.
+DESCRIPTION:Về khách sạn nghỉ\, sạc pin\, mặc thêm lớp cho 
+ buổi hoàng hôn.\nLưu ý: Khách sạn ở đường Hữu Nghị\, 
+ ngay đầu phía bắc phố Trung Ương.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Về khách sạn nghỉ\, sạc pin\, mặc thêm lớp cho 
+ buổi hoàng hôn.
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:noel2026-12-10@ngminh244-dot.github.io
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
+DTSTART:20261212T071000Z
+DTEND:20261212T073000Z
+SUMMARY:Đi bộ ra cầu sắt cũ trên sông Tùng Hoa\, phía đông 
+ Công viên Stalin.
+DESCRIPTION:Đi bộ ra cầu sắt cũ trên sông Tùng Hoa (松花江
+ 铁路大桥\, 老江桥)\, phía đông Công viên Stalin.\nLưu ý: M
+ ỐC GIỜ: có mặt trên cầu trước 15:30.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Đi bộ ra cầu sắt cũ trên sông Tùng Hoa\, phía đ
+ ông Công viên Stalin.
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:noel2026-12-11@ngminh244-dot.github.io
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
+DTSTART:20261212T073000Z
+DTEND:20261212T082000Z
+SUMMARY:Ngắm và chụp hoàng hôn trên cầu: mặt trời lặn kho
+ ảng 15:50 phía tây…
+DESCRIPTION:Ngắm và chụp hoàng hôn trên cầu: mặt trời lặn
+  khoảng 15:50 phía tây nam\, sau đó 20 phút trời chuyển xanh\
+ , đèn hai bờ sáng lên.\nLưu ý: MỐC GIỜ CỐ ĐỊNH: mặt t
+ rời lặn khoảng 15:50.\nGió trên cầu rất lạnh: khăn che m
+ ặt\, găng tay 2 lớp.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ngắm và chụp hoàng hôn trên cầu: mặt trời lặn
+  khoảng 15:50 phía tây…
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:noel2026-12-12@ngminh244-dot.github.io
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
+DTSTART:20261212T082000Z
+DTEND:20261212T090000Z
+SUMMARY:Đi bộ dọc Công viên Stalin bên bờ sông về khu phố 
+ Trung Ương.
+DESCRIPTION:Đi bộ dọc Công viên Stalin bên bờ sông về khu ph
+ ố Trung Ương.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Đi bộ dọc Công viên Stalin bên bờ sông về khu ph
+ ố Trung Ương.
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:noel2026-12-13@ngminh244-dot.github.io
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
+DTSTART:20261212T093000Z
+DTEND:20261212T113000Z
+SUMMARY:Ăn tối tự do quanh phố Trung Ương\, về khách sạn so
+ ạn vali.
+DESCRIPTION:Ăn tối tự do quanh phố Trung Ương\, về khách sạ
+ n soạn vali.\nLưu ý: Sáng mai 13/12 đi tàu G102 lúc 08:34 ở ga
+  Cáp Nhĩ Tân Tây: ngủ sớm.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ăn tối tự do quanh phố Trung Ương\, về khách sạ
+ n soạn vali.
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
