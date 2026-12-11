@@ -6,7 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Chuyến đi tháng 12
 BEGIN:VEVENT
 UID:noel2026-10-0@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261209T183000Z
 DTEND:20261209T184500Z
 SUMMARY:Có mặt sân bay Tân Sơn Nhất\, nhà ga số 2.
@@ -23,7 +24,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-10-1@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261209T213000Z
 DTEND:20261210T012000Z
 SUMMARY:Bay chuyến MU6024 từ Tân Sơn Nhất tới sân bay Phố Đ
@@ -43,7 +45,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-10-2@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261210T012000Z
 DTEND:20261210T024000Z
 SUMMARY:Nối chuyến ở sân bay Phố Đông (có 1 tiếng 40 phút)
@@ -64,7 +67,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-10-3@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261210T030000Z
 DTEND:20261210T060500Z
 SUMMARY:Bay chuyến MU5611 từ Phố Đông tới sân bay Thái Bình\
@@ -82,7 +86,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-10-4@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261210T060500Z
 DTEND:20261210T064000Z
 SUMMARY:Xuống máy bay\, lấy hành lý.
@@ -98,7 +103,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-10-5@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261210T064000Z
 DTEND:20261210T074000Z
 SUMMARY:Đi taxi về khách sạn Habusibao\, số 184 đường Hữu N
@@ -117,7 +123,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-10-6@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261210T074000Z
 DTEND:20261210T075500Z
 SUMMARY:Nhận phòng\, cất vali.
@@ -132,7 +139,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-10-7@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261210T075500Z
 DTEND:20261210T080500Z
 SUMMARY:Đi taxi sang phố Thấu Lung\, cạnh nhà thờ Sophia\, kho
@@ -149,7 +157,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-10-8@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261210T080500Z
 DTEND:20261210T090500Z
 SUMMARY:Mua đồ ấm ở tòa Manhattan\, khu bán quần áo mùa đô
@@ -170,7 +179,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-10-9@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261210T090500Z
 DTEND:20261210T093500Z
 SUMMARY:Đi bộ khoảng 3 phút sang quảng trường Sophia\, chụp 
@@ -188,7 +198,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-10-10@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261210T093500Z
 DTEND:20261210T095000Z
 SUMMARY:Đi bộ khoảng 600 m (10 phút) sang phố Trung Ương\, xu
@@ -205,7 +216,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-10-11@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261210T095000Z
 DTEND:20261210T100000Z
 SUMMARY:Đi bộ ngược lên phố\, ghé quán lẩu Sơn Hà Đồn l
@@ -222,7 +234,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-10-12@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261210T100000Z
 DTEND:20261210T105000Z
 SUMMARY:Sân Shock Courtyard: chụp người tuyết\, các tủ kính t
@@ -241,7 +254,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-10-13@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261210T105000Z
 DTEND:20261210T120000Z
 SUMMARY:Ăn tối ở quán lẩu Sơn Hà Đồn.
@@ -255,7 +269,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-10-14@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261210T120000Z
 DTEND:20261210T123000Z
 SUMMARY:Dạo phố Trung Ương lên phía Bắc\, ghé chợ đêm.
@@ -271,7 +286,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-10-15@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261210T123000Z
 DTEND:20261210T125000Z
 SUMMARY:Tới cuối phố\, Tháp phòng lũ: ngắm sông Tùng Hoa đ
@@ -288,7 +304,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-10-16@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261210T125000Z
 DTEND:20261210T130000Z
 SUMMARY:Đi bộ khoảng 800 m (10 phút) dọc bờ sông về khách s
@@ -305,7 +322,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-11-0@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261210T220000Z
 DTEND:20261210T223000Z
 SUMMARY:Dậy\, mặc đồ giữ nhiệt\, xuống sảnh khách sạn.
@@ -321,7 +339,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-11-1@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261210T223000Z
 DTEND:20261210T230000Z
 SUMMARY:Xe tour đón ở sảnh khách sạn.
@@ -336,7 +355,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-11-2@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261210T230000Z
 DTEND:20261211T020000Z
 SUMMARY:Đi xe tour lên Yabuli\, khoảng 200 km\, mất khoảng 3 ti
@@ -352,7 +372,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-11-3@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261211T020000Z
 DTEND:20261211T033000Z
 SUMMARY:Khu nghỉ dưỡng Sunshine ở Yabuli: đi cáp treo ngắm nú
@@ -369,7 +390,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-11-4@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261211T033000Z
 DTEND:20261211T043000Z
 SUMMARY:Ăn trưa.
@@ -382,7 +404,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-11-5@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261211T050000Z
 DTEND:20261211T063000Z
 SUMMARY:Đi rừng nguyên sinh\, hoặc đi tàu nhỏ chạy trong rừ
@@ -400,7 +423,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-11-6@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261211T063000Z
 DTEND:20261211T073000Z
 SUMMARY:Chụp ảnh quanh khu nghỉ dưỡng.
@@ -414,7 +438,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-11-7@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261211T073000Z
 DTEND:20261211T103000Z
 SUMMARY:Đi xe tour về lại Cáp Nhĩ Tân\, khoảng 3 tiếng.
@@ -427,7 +452,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-11-8@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261211T103000Z
 DTEND:20261211T104500Z
 SUMMARY:Về khách sạn cất đồ.
@@ -440,7 +466,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-11-9@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261211T104500Z
 DTEND:20261211T105500Z
 SUMMARY:Đi bộ khoảng 10 phút ra phố Trung Ương.
@@ -453,7 +480,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-11-10@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261211T105500Z
 DTEND:20261211T121500Z
 SUMMARY:Ăn tối ở quán bất kỳ quanh phố Trung Ương\, chọn 
@@ -472,12 +500,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-11-11@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261211T121500Z
 DTEND:20261211T123000Z
 SUMMARY:Đi bộ về khách sạn\, nghỉ sớm.
 DESCRIPTION:Đi bộ về khách sạn\, nghỉ sớm.\nLưu ý: Sáng ma
- i 07:15 đi chụp nhà thờ Sophia.
+ i 08:00 thức dậy\, 09:00 có mặt nhà thờ Sophia.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Đi bộ về khách sạn\, nghỉ sớm.
@@ -486,277 +515,268 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-12-0@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
-DTSTART:20261211T231500Z
-DTEND:20261211T232500Z
-SUMMARY:Đi taxi từ khách sạn sang nhà thờ Sophia\, khoảng 2\,5
-  km\, mất 10 phút.
-DESCRIPTION:Đi taxi từ khách sạn sang nhà thờ Sophia\, khoảng 
- 2\,5 km\, mất 10 phút.\nLưu ý: MỐC GIỜ: rời khách sạn lúc
-  07:15. Trời sáng khoảng 7 giờ.
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
+DTSTART:20261212T000000Z
+DTEND:20261212T004000Z
+SUMMARY:Thức dậy\, mặc ấm 3 lớp\, sạc đầy điện thoại 
+ và pin dự phòng.
+DESCRIPTION:Thức dậy\, mặc ấm 3 lớp\, sạc đầy điện tho
+ ại và pin dự phòng.\nĂn: Ăn sáng nhẹ ở khách sạn hoặc 
+ cửa hàng tiện lợi gần đó\nLưu ý: Trời lạnh làm pin t
+ ụt rất nhanh: để điện thoại và pin dự phòng trong túi 
+ áo trong.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Đi taxi từ khách sạn sang nhà thờ Sophia\, khoảng 
- 2\,5 km\, mất 10 phút.
+DESCRIPTION:Thức dậy\, mặc ấm 3 lớp\, sạc đầy điện tho
+ ại và pin dự phòng.
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-12-1@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
-DTSTART:20261211T232500Z
-DTEND:20261212T000500Z
-SUMMARY:Chụp nhà thờ St. Sophia lúc trời sáng: mặt trước nh
- à thờ\, quảng…
-DESCRIPTION:Chụp nhà thờ St. Sophia lúc trời sáng: mặt trướ
- c nhà thờ\, quảng trường Sophia và các dãy nhà kiểu châu 
- Âu trên phố Thấu Lung.\nLưu ý: Giờ này quảng trường gầ
- n như vắng\, nắng sớm chiếu lên tường gạch đỏ rất đ
- ẹp.\nTối 10/12 đã chụp nhà thờ lúc lên đèn\, sáng nay ch
- ụp bản ban ngày.
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
+DTSTART:20261212T004000Z
+DTEND:20261212T010000Z
+SUMMARY:Đi taxi hoặc Didi từ khách sạn tới Nhà thờ Sophia\, 
+ khoảng 10 phút.
+DESCRIPTION:Đi taxi hoặc Didi từ khách sạn tới Nhà thờ Sophi
+ a (圣索菲亚大教堂)\, khoảng 10 phút.\nLưu ý: Đọc cho tài
+  xế: 圣索菲亚大教堂.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Chụp nhà thờ St. Sophia lúc trời sáng: mặt trướ
- c nhà thờ\, quảng…
+DESCRIPTION:Đi taxi hoặc Didi từ khách sạn tới Nhà thờ Sophi
+ a\, khoảng 10 phút.
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-12-2@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
-DTSTART:20261212T000500Z
-DTEND:20261212T002000Z
-SUMMARY:Đi taxi sang khu phố Baroque Trung Hoa (quận Đạo Ngoại)
- \, khoảng 3…
-DESCRIPTION:Đi taxi sang khu phố Baroque Trung Hoa (quận Đạo Ngo
- ại)\, khoảng 3 km\, mất 15 phút.
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
+DTSTART:20261212T010000Z
+DTEND:20261212T014500Z
+SUMMARY:Chụp ảnh Nhà thờ Sophia: mặt tiền từ quảng trườ
+ ng\, góc chéo qua…
+DESCRIPTION:Chụp ảnh Nhà thờ Sophia: mặt tiền từ quảng tr
+ ường\, góc chéo qua hàng cây phủ tuyết\, ảnh với đàn ch
+ im bồ câu.\nLưu ý: MỐC GIỜ: có mặt lúc 09:00\, buổi sáng
+  còn vắng\, nắng chiếu lên mặt tiền.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Đi taxi sang khu phố Baroque Trung Hoa (quận Đạo Ngo
- ại)\, khoảng 3…
+DESCRIPTION:Chụp ảnh Nhà thờ Sophia: mặt tiền từ quảng tr
+ ường\, góc chéo qua…
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-12-3@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
-DTSTART:20261212T002000Z
-DTEND:20261212T010000Z
-SUMMARY:Ăn sáng ở quán Quốc Doanh Hướng Tiền\, ngay trong khu
-  Baroque.
-DESCRIPTION:Ăn sáng ở quán Quốc Doanh Hướng Tiền (国营向
- 前饭店\, đường 北十五道街)\, ngay trong khu Baroque.\nĂn: B
- ữa sáng kiểu Đông Bắc\nLưu ý: Quán mở cửa từ 05:30. Qu
- án đông thì ăn quán bất kỳ gần đó.
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
+DTSTART:20261212T014500Z
+DTEND:20261212T021500Z
+SUMMARY:Đi taxi sang Công viên Âm nhạc Quần Lực\, khoảng 10 k
+ m\, 25 đến 30 phút.
+DESCRIPTION:Đi taxi sang Công viên Âm nhạc Quần Lực (群力音
+ 乐公园)\, khoảng 10 km\, 25 đến 30 phút.\nLưu ý: Đọc cho t
+ ài xế: 群力音乐公园 大雪人.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ăn sáng ở quán Quốc Doanh Hướng Tiền\, ngay trong
-  khu Baroque.
+DESCRIPTION:Đi taxi sang Công viên Âm nhạc Quần Lực\, khoảng 
+ 10 km\, 25 đến 30 phút.
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-12-4@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
-DTSTART:20261212T010000Z
-DTEND:20261212T024500Z
-SUMMARY:Chụp ảnh khu phố Baroque Trung Hoa:
-DESCRIPTION:Chụp ảnh khu phố Baroque Trung Hoa:\ncây thông Noel v
- à tiệm McDonald's trang trí Giáng sinh\, quán 人民咖啡馆\, ti
- ệm sách Tùng Quang Lý (松光里书店) trong sân nhà cổ.\nLưu
-  ý: Buổi sáng còn vắng\, nắng chiếu nghiêng\, chụp đẹp.
- \nThứ Bảy đông hơn ngày thường\, nên chụp trước 10 gi
- ờ.
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
+DTSTART:20261212T021500Z
+DTEND:20261212T030000Z
+SUMMARY:Chụp ảnh người tuyết khổng lồ ở Công viên Âm nh
+ ạc: mũ đỏ\, khăn đỏ\,…
+DESCRIPTION:Chụp ảnh người tuyết khổng lồ ở Công viên Â
+ m nhạc (大雪人): mũ đỏ\, khăn đỏ\, cao khoảng 19 m.\nLưu
+  ý: CHƯA CHẮC ĐÃ XONG: mùa trước người tuyết xong phần 
+ thân ngày 15/12\, ngày 12/12 có thể vẫn đang đắp.\nTối 11/
+ 12 xem ảnh mới trên Xiaohongshu (搜: 音乐公园 大雪人). Chư
+ a xong thì bỏ điểm này\, đi thẳng phố Trung Ương và chụ
+ p lâu hơn ở Sophia.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Chụp ảnh khu phố Baroque Trung Hoa:
+DESCRIPTION:Chụp ảnh người tuyết khổng lồ ở Công viên Â
+ m nhạc: mũ đỏ\, khăn đỏ\,…
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-12-5@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
-DTSTART:20261212T024500Z
-DTEND:20261212T031500Z
-SUMMARY:Ngồi quán cafe Baroque Gallery cho ấm người.
-DESCRIPTION:Ngồi quán cafe Baroque Gallery (巴洛克画廊咖啡) cho
-  ấm người.\nĂn: Cafe
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
+DTSTART:20261212T030000Z
+DTEND:20261212T033000Z
+SUMMARY:Đi taxi về phố Trung Ương\, khoảng 10 km\, 30 phút.
+DESCRIPTION:Đi taxi về phố Trung Ương (中央大街)\, khoảng 10
+  km\, 30 phút.\nLưu ý: Đọc cho tài xế: 中央大街.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ngồi quán cafe Baroque Gallery cho ấm người.
+DESCRIPTION:Đi taxi về phố Trung Ương\, khoảng 10 km\, 30 phút.
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-12-6@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
-DTSTART:20261212T031500Z
-DTEND:20261212T033000Z
-SUMMARY:Đi taxi từ khu Baroque sang phố Trung Ương\, khoảng 4 km
- \, mất 15 phút.
-DESCRIPTION:Đi taxi từ khu Baroque sang phố Trung Ương\, khoảng 
- 4 km\, mất 15 phút.
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
+DTSTART:20261212T033000Z
+DTEND:20261212T043000Z
+SUMMARY:Ăn trưa trên phố Trung Ương: nhà hàng Nga Hoa Mai hoặc
+  quán bất kỳ…
+DESCRIPTION:Ăn trưa trên phố Trung Ương: nhà hàng Nga Hoa Mai (
+ 华梅西餐厅) hoặc quán bất kỳ gần đó.\nĂn: Súp củ d
+ ền\, bò hầm nồi đất\, cá hồi chiên\; kem que Madier (马
+ 迭尔冰棍)\nLưu ý: Hoa Mai rất đông giờ trưa: tới trước
+  11:45\, đông thì đổi quán gần đó.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Đi taxi từ khu Baroque sang phố Trung Ương\, khoảng 
- 4 km\, mất 15 phút.
+DESCRIPTION:Ăn trưa trên phố Trung Ương: nhà hàng Nga Hoa Mai ho
+ ặc quán bất kỳ…
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-12-7@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
-DTSTART:20261212T033000Z
-DTEND:20261212T044500Z
-SUMMARY:Chụp phố Trung Ương lúc trời sáng: các tòa nhà kiể
- u châu Âu\, cổng…
-DESCRIPTION:Chụp phố Trung Ương lúc trời sáng: các tòa nhà k
- iểu châu Âu\, cổng Nam\, sân Shock Courtyard ban ngày.\nĂn trư
- a ở quán bất kỳ trên phố hoặc trong các hẻm bên cạnh.\
- nĂn: Sủi cảo hoặc món Đông Bắc\nLưu ý: Tối 10/12 đã ch
- ụp phố lúc lên đèn\, trưa nay chụp bản ban ngày.
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
+DTSTART:20261212T043000Z
+DTEND:20261212T051500Z
+SUMMARY:Chụp ảnh phố Trung Ương: đường lát đá\, các tòa 
+ nhà kiểu châu Âu\,…
+DESCRIPTION:Chụp ảnh phố Trung Ương: đường lát đá\, các t
+ òa nhà kiểu châu Âu\, cửa tiệm Thu Lâm.\nLưu ý: Mỗi đi
+ ểm 30 đến 45 phút. Ghé quán cà phê làm ấm tay chân giữa 
+ các lượt chụp.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Chụp phố Trung Ương lúc trời sáng: các tòa nhà k
- iểu châu Âu\, cổng…
+DESCRIPTION:Chụp ảnh phố Trung Ương: đường lát đá\, các t
+ òa nhà kiểu châu Âu\,…
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-12-8@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
-DTSTART:20261212T044500Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
+DTSTART:20261212T051500Z
 DTEND:20261212T063000Z
-SUMMARY:Đi bộ khoảng 10 phút ra công viên Stalin bên bờ sông.
-DESCRIPTION:Đi bộ khoảng 10 phút ra công viên Stalin (斯大林
- 公园) bên bờ sông.\nĐi xuống mặt sông Tùng Hoa đóng băng
-  chụp ảnh\; nếu có trò chơi trên băng (xe trượt\, trượt
-  băng) thì chơi thử.\nĂn: Ăn vặt trên bờ sông\nLưu ý: Cá
- c trò trên mặt sông có thể chưa mở giữa tháng 12\, khi đ
- ó chỉ chụp ảnh.\nKhách sạn ngay cạnh công viên: lạnh qu
- á thì về sưởi ấm một lúc.
+SUMMARY:Chụp tiếp đầu phía bắc phố Trung Ương và Tháp ph
+ òng lũ bên bờ sông…
+DESCRIPTION:Chụp tiếp đầu phía bắc phố Trung Ương và Tháp
+  phòng lũ (防洪纪念塔) bên bờ sông Tùng Hoa đóng băng.\n
+ Ăn: Cà phê\, trà nóng
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Đi bộ khoảng 10 phút ra công viên Stalin bên bờ s
- ông.
+DESCRIPTION:Chụp tiếp đầu phía bắc phố Trung Ương và Tháp
+  phòng lũ bên bờ sông…
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-12-9@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261212T063000Z
-DTEND:20261212T082000Z
-SUMMARY:Đi bộ dọc bờ sông khoảng 1 km tới Nhà triển lãm T
- rung Đông Thiết Lộ.
-DESCRIPTION:Đi bộ dọc bờ sông khoảng 1 km tới Nhà triển l
- ãm Trung Đông Thiết Lộ (中东铁路印象馆\, số 2-1 phố St
- alin).\nChụp bờ sông\, rồi đi bộ lên cầu sắt cũ (cầu 
- đường sắt Trung Đông\, nay là cầu đi bộ): khung thép\, c
- ây cầu vòm trắng bên cạnh\, ngắm hoàng hôn.\nLưu ý: MỐC
-  GIỜ CỐ ĐỊNH: mặt trời lặn khoảng 15:50. Có mặt trên 
- cầu trước 15:30.
+DTEND:20261212T071000Z
+SUMMARY:Về khách sạn nghỉ\, sạc pin\, mặc thêm lớp cho bu
+ ổi hoàng hôn.
+DESCRIPTION:Về khách sạn nghỉ\, sạc pin\, mặc thêm lớp cho 
+ buổi hoàng hôn.\nLưu ý: Khách sạn ở đường Hữu Nghị\, 
+ ngay đầu phía bắc phố Trung Ương.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Đi bộ dọc bờ sông khoảng 1 km tới Nhà triển l
- ãm Trung Đông Thiết Lộ.
+DESCRIPTION:Về khách sạn nghỉ\, sạc pin\, mặc thêm lớp cho 
+ buổi hoàng hôn.
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-12-10@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
-DTSTART:20261212T082000Z
-DTEND:20261212T084000Z
-SUMMARY:Đi bộ khoảng 1 km dọc bờ sông về khách sạn.
-DESCRIPTION:Đi bộ khoảng 1 km dọc bờ sông về khách sạn.
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
+DTSTART:20261212T071000Z
+DTEND:20261212T073000Z
+SUMMARY:Đi bộ ra cầu sắt cũ trên sông Tùng Hoa\, phía đông 
+ Công viên Stalin.
+DESCRIPTION:Đi bộ ra cầu sắt cũ trên sông Tùng Hoa (松花江
+ 铁路大桥\, 老江桥)\, phía đông Công viên Stalin.\nLưu ý: M
+ ỐC GIỜ: có mặt trên cầu trước 15:30.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Đi bộ khoảng 1 km dọc bờ sông về khách sạn.
+DESCRIPTION:Đi bộ ra cầu sắt cũ trên sông Tùng Hoa\, phía đ
+ ông Công viên Stalin.
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-12-11@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
-DTSTART:20261212T084000Z
-DTEND:20261212T094500Z
-SUMMARY:Nghỉ ở khách sạn\, sưởi ấm\, sạc pin điện thoạ
- i và máy ảnh.
-DESCRIPTION:Nghỉ ở khách sạn\, sưởi ấm\, sạc pin điện th
- oại và máy ảnh.
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
+DTSTART:20261212T073000Z
+DTEND:20261212T082000Z
+SUMMARY:Ngắm và chụp hoàng hôn trên cầu: mặt trời lặn kho
+ ảng 15:50 phía tây…
+DESCRIPTION:Ngắm và chụp hoàng hôn trên cầu: mặt trời lặn
+  khoảng 15:50 phía tây nam\, sau đó 20 phút trời chuyển xanh\
+ , đèn hai bờ sáng lên.\nLưu ý: MỐC GIỜ CỐ ĐỊNH: mặt t
+ rời lặn khoảng 15:50.\nGió trên cầu rất lạnh: khăn che m
+ ặt\, găng tay 2 lớp.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Nghỉ ở khách sạn\, sưởi ấm\, sạc pin điện th
- oại và máy ảnh.
+DESCRIPTION:Ngắm và chụp hoàng hôn trên cầu: mặt trời lặn
+  khoảng 15:50 phía tây…
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-12-12@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
-DTSTART:20261212T094500Z
-DTEND:20261212T100000Z
-SUMMARY:Đi bộ sang phố Trung Ương\, chụp tượng ông già Noel
-  trước cửa nhà…
-DESCRIPTION:Đi bộ sang phố Trung Ương\, chụp tượng ông già 
- Noel trước cửa nhà hàng Tatoc (塔道斯西餐厅).
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
+DTSTART:20261212T082000Z
+DTEND:20261212T090000Z
+SUMMARY:Đi bộ dọc Công viên Stalin bên bờ sông về khu phố 
+ Trung Ương.
+DESCRIPTION:Đi bộ dọc Công viên Stalin bên bờ sông về khu ph
+ ố Trung Ương.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Đi bộ sang phố Trung Ương\, chụp tượng ông già 
- Noel trước cửa nhà…
+DESCRIPTION:Đi bộ dọc Công viên Stalin bên bờ sông về khu ph
+ ố Trung Ương.
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-12-13@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
-DTSTART:20261212T100000Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
+DTSTART:20261212T093000Z
 DTEND:20261212T113000Z
-SUMMARY:Ăn tối ở nhà hàng Nga Hoa Mai.
-DESCRIPTION:Ăn tối ở nhà hàng Nga Hoa Mai (华梅西餐厅\, số 
- 112 phố Trung Ương).\nĂn: Bò hầm nồi đất kiểu Nga\nLưu 
- ý: Quán mở từ năm 1925\, khoảng 110 tệ một người.
+SUMMARY:Ăn tối tự do quanh phố Trung Ương\, về khách sạn so
+ ạn vali.
+DESCRIPTION:Ăn tối tự do quanh phố Trung Ương\, về khách sạ
+ n soạn vali.\nLưu ý: Sáng mai 13/12 đi tàu G102 lúc 08:34 ở ga
+  Cáp Nhĩ Tân Tây: ngủ sớm.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ăn tối ở nhà hàng Nga Hoa Mai.
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:noel2026-12-14@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
-DTSTART:20261212T113000Z
-DTEND:20261212T123000Z
-SUMMARY:Dạo phố Trung Ương buổi tối. Muốn chụp lại nhà t
- hờ Sophia ban đêm…
-DESCRIPTION:Dạo phố Trung Ương buổi tối. Muốn chụp lại nh
- à thờ Sophia ban đêm thì đi bộ thêm 10 phút.\nĂn: Lê đông
-  lạnh\, kem Mã Điệp Nhĩ
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Dạo phố Trung Ương buổi tối. Muốn chụp lại nh
- à thờ Sophia ban đêm…
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:noel2026-12-15@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
-DTSTART:20261212T123000Z
-DTEND:20261212T124500Z
-SUMMARY:Về khách sạn\, soạn vali.
-DESCRIPTION:Về khách sạn\, soạn vali.\nLưu ý: Sáng mai trả ph
- òng lúc 07:15\, đi tàu G102 lúc 08:34 ở ga Cáp Nhĩ Tân Tây.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Về khách sạn\, soạn vali.
+DESCRIPTION:Ăn tối tự do quanh phố Trung Ương\, về khách sạ
+ n soạn vali.
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-13-0@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261212T224500Z
 DTEND:20261212T231500Z
 SUMMARY:Dậy\, trả phòng.
@@ -769,7 +789,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-13-1@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261212T231500Z
 DTEND:20261212T234500Z
 SUMMARY:Đi taxi ra ga Cáp Nhĩ Tân Tây\, khoảng 12 km\, mất 25 đ
@@ -785,7 +806,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-13-2@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261212T234500Z
 DTEND:20261213T002500Z
 SUMMARY:Qua cửa an ninh\, đưa hộ chiếu kiểm tra\, ăn sáng tro
@@ -802,7 +824,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-13-3@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261213T003400Z
 DTEND:20261213T053600Z
 SUMMARY:Đi tàu cao tốc G102 từ ga Cáp Nhĩ Tân Tây tới ga Bắ
@@ -822,7 +845,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-13-4@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261213T053600Z
 DTEND:20261213T055500Z
 SUMMARY:Xuống tàu ở ga Bắc Kinh\, đi theo biển 出站口 (cửa
@@ -841,7 +865,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-13-5@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261213T055500Z
 DTEND:20261213T062500Z
 SUMMARY:Đi taxi về khách sạn Pan Pacific\, khoảng 7 km\, mất 25
@@ -859,7 +884,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-13-6@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261213T062500Z
 DTEND:20261213T064500Z
 SUMMARY:Nhận phòng\, cất vali.
@@ -872,7 +898,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-13-7@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261213T064500Z
 DTEND:20261213T071500Z
 SUMMARY:Đi taxi sang hẻm Ngũ Đạo Doanh\, khoảng 8 km\, mất 25 
@@ -889,7 +916,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-13-8@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261213T071500Z
 DTEND:20261213T074500Z
 SUMMARY:Ăn ở quán mì Lục Diện Thọ Diện\, số 67 hẻm Ngũ 
@@ -907,7 +935,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-13-9@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261213T075000Z
 DTEND:20261213T080000Z
 SUMMARY:Đi taxi sang quán cafe Still Water\, số 69 phố Cổ Lâu Đ
@@ -925,7 +954,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-13-10@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261213T080000Z
 DTEND:20261213T085000Z
 SUMMARY:Quán cafe Still Water: lên sân thượng ngắm hoàng hôn tr
@@ -942,7 +972,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-13-11@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261213T085500Z
 DTEND:20261213T093000Z
 SUMMARY:Đi bộ khoảng 3 phút sang quán Giải Tam Bảo trên cùng
@@ -960,7 +991,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-13-12@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261213T093000Z
 DTEND:20261213T101500Z
 SUMMARY:Đi bộ khoảng 5 phút tới cổng Bắc phố Nam La Cổ H
@@ -979,7 +1011,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-13-13@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261213T101500Z
 DTEND:20261213T103500Z
 SUMMARY:Từ cổng Nam phố Nam La\, đi taxi sang tiệm bánh 72 Hầ
@@ -996,7 +1029,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-13-14@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261213T103500Z
 DTEND:20261213T105000Z
 SUMMARY:Tiệm bánh 72 Hầu Bính: mua bánh cung đình làm quà.
@@ -1011,7 +1045,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-13-15@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261213T105000Z
 DTEND:20261213T110000Z
 SUMMARY:Đi taxi sang quán thịt nướng Đồng Gia\, số 16 phố C
@@ -1028,7 +1063,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-13-16@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261213T110000Z
 DTEND:20261213T121500Z
 SUMMARY:Ăn tối ở quán Đồng Gia.
@@ -1044,7 +1080,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-13-17@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261213T121500Z
 DTEND:20261213T123500Z
 SUMMARY:Đi bộ khoảng 3 phút sang Cổ Lâu và Chung Lâu\, chụp 
@@ -1060,7 +1097,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-13-18@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261213T123500Z
 DTEND:20261213T130000Z
 SUMMARY:Đi taxi về khu Tây Đơn\, khoảng 8 km\, mất 25 phút.
@@ -1076,7 +1114,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-13-19@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261213T130000Z
 DTEND:20261213T132000Z
 SUMMARY:Ghé tiệm Hồng Tinh Tiền Tiến trong trung tâm thương m
@@ -1095,7 +1134,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-14-0@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261213T233000Z
 DTEND:20261213T235000Z
 SUMMARY:Dậy\, chuẩn bị đồ.
@@ -1110,7 +1150,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-14-1@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261213T235000Z
 DTEND:20261214T005000Z
 SUMMARY:Đi taxi ra Universal Beijing\, khoảng 35 km\, mất 50 đến 
@@ -1129,7 +1170,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-14-2@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261214T005000Z
 DTEND:20261214T012000Z
 SUMMARY:Đi bộ từ chỗ xuống xe qua khu CityWalk tới cổng côn
@@ -1147,7 +1189,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-14-3@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261214T013000Z
 DTEND:20261214T101500Z
 SUMMARY:Chơi Universal Beijing.
@@ -1162,7 +1205,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-14-4@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261214T090000Z
 DTEND:20261214T091500Z
 SUMMARY:Trời tối: xem cây thông Noel lên đèn và màn trình di
@@ -1179,7 +1223,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-14-5@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261214T101500Z
 DTEND:20261214T103500Z
 SUMMARY:Đi bộ từ cổng công viên ra bãi taxi\, khoảng 15 đế
@@ -1196,7 +1241,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-14-6@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261214T103500Z
 DTEND:20261214T111500Z
 SUMMARY:Đi taxi sang quán Nam Nhai Bắc Hạng ở khu Bát Lý Trang\
@@ -1213,7 +1259,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-14-7@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261214T111500Z
 DTEND:20261214T123000Z
 SUMMARY:Ăn tối ở quán Nam Nhai Bắc Hạng.
@@ -1227,7 +1274,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-14-8@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261214T123000Z
 DTEND:20261214T131000Z
 SUMMARY:Đi taxi về khách sạn\, khoảng 17 km\, mất 35 đến 40 
@@ -1243,7 +1291,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-15-0@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261214T225000Z
 DTEND:20261214T232000Z
 SUMMARY:Đi bộ ra quán bánh bao Khánh Phong\, chi nhánh gần khác
@@ -1261,7 +1310,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-15-1@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261214T233000Z
 DTEND:20261214T235000Z
 SUMMARY:Đi taxi tới cổng Tây Thiên Đàn\, khoảng 6 km\, mất k
@@ -1278,7 +1328,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-15-2@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261214T235000Z
 DTEND:20261215T000000Z
 SUMMARY:Qua cổng soát vé\, đi bộ khoảng 10 phút tới đàn Vi
@@ -1295,7 +1346,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-15-3@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261215T000000Z
 DTEND:20261215T013000Z
 SUMMARY:Tham quan Thiên Đàn\, lần lượt:
@@ -1313,7 +1365,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-15-4@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261215T013500Z
 DTEND:20261215T015500Z
 SUMMARY:Đi taxi từ cổng Bắc Thiên Đàn tới khu Nam Trì Tử\,
@@ -1330,7 +1383,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-15-5@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261215T015500Z
 DTEND:20261215T021000Z
 SUMMARY:Đi bộ qua cổng Thiên An Môn và Đoan Môn tới Ngọ Mô
@@ -1349,7 +1403,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-15-6@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261215T021000Z
 DTEND:20261215T042000Z
 SUMMARY:Tham quan Cố Cung theo trục chính\, lần lượt:
@@ -1370,7 +1425,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-15-7@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261215T042000Z
 DTEND:20261215T043500Z
 SUMMARY:Đi bộ ra cổng Đông Hoa Môn\, khoảng 15 phút.
@@ -1383,7 +1439,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-15-8@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261215T043500Z
 DTEND:20261215T045000Z
 SUMMARY:Đi bộ sang nhà hàng Minh Viên ở phố Đông An Môn\, kh
@@ -1399,7 +1456,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-15-9@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261215T045000Z
 DTEND:20261215T054000Z
 SUMMARY:Ăn trưa ở nhà hàng Minh Viên.
@@ -1414,7 +1472,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-15-10@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261215T054000Z
 DTEND:20261215T055500Z
 SUMMARY:Đi bộ khoảng 5 phút sang tiệm Beijing Pie ở hẻm Tích
@@ -1431,7 +1490,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-15-11@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261215T055500Z
 DTEND:20261215T062000Z
 SUMMARY:Đi taxi sang cổng Bắc công viên Bắc Hải\, khoảng 5 k
@@ -1448,7 +1508,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-15-12@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261215T062000Z
 DTEND:20261215T074500Z
 SUMMARY:Công viên Bắc Hải:
@@ -1464,7 +1525,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-15-13@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261215T074500Z
 DTEND:20261215T081000Z
 SUMMARY:Đi bộ dọc bờ hồ phía Đông ra cổng Đông Bắc Hả
@@ -1482,7 +1544,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-15-14@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261215T081000Z
 DTEND:20261215T085500Z
 SUMMARY:Giác Lâu: chụp hoàng hôn bên hào nước Cố Cung.
@@ -1496,7 +1559,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-15-15@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261215T085500Z
 DTEND:20261215T091000Z
 SUMMARY:Đi taxi sang quán lẩu Nha Nhi Lý Ký\, số 2 Tiền Hải 
@@ -1513,7 +1577,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-15-16@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261215T091000Z
 DTEND:20261215T104500Z
 SUMMARY:Ăn tối ở quán Nha Nhi Lý Ký.
@@ -1529,7 +1594,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-15-17@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261215T104500Z
 DTEND:20261215T111000Z
 SUMMARY:Đi taxi về khu Tuyên Vũ Môn\, khoảng 7 km\, mất 20 phú
@@ -1545,7 +1611,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-15-18@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261215T111000Z
 DTEND:20261215T113000Z
 SUMMARY:Ghé tiệm Holiland chi nhánh Tuyên Vũ Môn\, rồi về khá
@@ -1562,7 +1629,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-16-0@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261215T214500Z
 DTEND:20261215T221500Z
 SUMMARY:Dậy\, trả phòng.
@@ -1576,7 +1644,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-16-1@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261215T221500Z
 DTEND:20261215T230000Z
 SUMMARY:Đi taxi ra sân bay Thủ Đô Bắc Kinh\, nhà ga số 3\, kho
@@ -1593,7 +1662,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-16-2@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261215T230000Z
 DTEND:20261216T013000Z
 SUMMARY:Check-in chuyến CX347 ở quầy Cathay Pacific\, làm thủ t
@@ -1611,7 +1681,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-16-3@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261216T020000Z
 DTEND:20261216T055000Z
 SUMMARY:Bay chuyến CX347 của Cathay Pacific từ Bắc Kinh tới sâ
@@ -1627,7 +1698,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-16-4@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261216T055000Z
 DTEND:20261216T064000Z
 SUMMARY:Làm thủ tục nhập cảnh Hồng Kông\, lấy hành lý.
@@ -1642,7 +1714,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-16-5@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261216T064000Z
 DTEND:20261216T070000Z
 SUMMARY:Đi taxi (dưới 10 phút) hoặc xe buýt S1 (10 đến 15 phú
@@ -1660,7 +1733,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-16-6@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261216T070000Z
 DTEND:20261216T071500Z
 SUMMARY:Gửi vali vào tủ khóa tự động của Citygate\, ở tầ
@@ -1677,7 +1751,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-16-7@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261216T071500Z
 DTEND:20261216T081500Z
 SUMMARY:Ăn trưa muộn trong Citygate: nhà hàng Hàn Banchan and Cook
@@ -1697,7 +1772,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-16-8@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261216T081500Z
 DTEND:20261216T103000Z
 SUMMARY:Mua sắm ở Citygate Outlets.
@@ -1711,7 +1787,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-16-9@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261216T103000Z
 DTEND:20261216T112000Z
 SUMMARY:Lấy vali\, đi taxi về khách sạn Hopewell\, số 15 Kenned
@@ -1729,7 +1806,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-16-10@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261216T112000Z
 DTEND:20261216T114000Z
 SUMMARY:Nhận phòng\, cất vali.
@@ -1742,7 +1820,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-16-11@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261216T114000Z
 DTEND:20261216T115500Z
 SUMMARY:Đi taxi sang Causeway Bay (khoảng 2 km\, 10 phút) tới quán
@@ -1760,7 +1839,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-16-12@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261216T120000Z
 DTEND:20261216T133000Z
 SUMMARY:Ăn tối lẩu kiểu Hồng Kông ở quán 樓下火鍋\, tran
@@ -1780,7 +1860,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-16-13@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261216T133000Z
 DTEND:20261216T143000Z
 SUMMARY:Đi bộ khoảng 5 phút sang Don Don Donki Causeway Bay\, siêu
@@ -1797,7 +1878,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-16-14@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261216T143000Z
 DTEND:20261216T144500Z
 SUMMARY:Đi taxi về khách sạn\, khoảng 10 phút.
@@ -1810,7 +1892,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-17-0@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261216T233000Z
 DTEND:20261216T235000Z
 SUMMARY:Đi bộ ra ga MTR Wan Chai (khoảng 8 phút)\, đi tuyến Isla
@@ -1827,7 +1910,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-17-1@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261216T235000Z
 DTEND:20261217T004500Z
 SUMMARY:Ăn sáng điểm tâm xe đẩy ở trà lâu Liên Hương Lâu
@@ -1848,7 +1932,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-17-2@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261217T004500Z
 DTEND:20261217T005500Z
 SUMMARY:Đi MTR từ ga Sheung Wan tới ga Sai Ying Pun (1 ga\, khoảng
@@ -1864,7 +1949,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-17-3@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261217T005500Z
 DTEND:20261217T011500Z
 SUMMARY:Chụp ảnh ở dốc phố Centre\, Sai Ying Pun: con dốc đ
@@ -1883,7 +1969,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-17-4@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261217T011500Z
 DTEND:20261217T012500Z
 SUMMARY:Đi MTR từ ga Sai Ying Pun tới ga Kennedy Town (2 ga\, khoả
@@ -1899,7 +1986,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-17-5@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261217T012500Z
 DTEND:20261217T023000Z
 SUMMARY:Chụp ảnh ở Kennedy Town: góc phố Davis và Forbes có bi
@@ -1921,7 +2009,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-17-6@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261217T023000Z
 DTEND:20261217T025000Z
 SUMMARY:Đi MTR về ga Sheung Wan (3 ga)\, đi bộ khoảng 8 phút t
@@ -1938,7 +2027,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-17-7@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261217T025000Z
 DTEND:20261217T032000Z
 SUMMARY:Ăn ở Thắng Hương Viên\, quán vỉa hè lâu đời từ 
@@ -1957,7 +2047,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-17-8@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261217T032000Z
 DTEND:20261217T034000Z
 SUMMARY:Đi bộ khoảng 2 phút sang Lan Phương Viên\, số 2 phố 
@@ -1976,7 +2067,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-17-9@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261217T034000Z
 DTEND:20261217T040000Z
 SUMMARY:Đi bộ khoảng 20 phút xuống bến phà Central số 7 (Sta
@@ -1992,7 +2084,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-17-10@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261217T040000Z
 DTEND:20261217T041500Z
 SUMMARY:Đi phà Star Ferry qua cảng Victoria sang Tsim Sha Tsui\, ch
@@ -2008,7 +2101,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-17-11@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261217T041500Z
 DTEND:20261217T043000Z
 SUMMARY:Đi bộ khoảng 10 phút tới K11 Art Mall\, số 18 đường
@@ -2024,7 +2118,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-17-12@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261217T043000Z
 DTEND:20261217T061500Z
 SUMMARY:Dạo K11 Art Mall: 7 tầng\, đồ hiệu\, đồ chơi Pop Mar
@@ -2041,7 +2136,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-17-13@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261217T061500Z
 DTEND:20261217T064000Z
 SUMMARY:Đi MTR từ ga Tsim Sha Tsui tới ga Prince Edward\, ra cửa B
@@ -2057,7 +2153,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-17-14@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261217T064000Z
 DTEND:20261217T073000Z
 SUMMARY:Trà chiều ở Kim Hoa Băng Sảnh\, số 47 phố Bute.
@@ -2073,7 +2170,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-17-15@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261217T073000Z
 DTEND:20261217T074500Z
 SUMMARY:Đi bộ khoảng 12 phút xuống trung tâm thương mại Lang
@@ -2089,7 +2187,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-17-16@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261217T074500Z
 DTEND:20261217T084500Z
 SUMMARY:Langham Place mùa Giáng sinh có khu Hello Kitty: cây thông n
@@ -2107,7 +2206,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-17-17@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261217T084500Z
 DTEND:20261217T091500Z
 SUMMARY:Đi MTR từ ga Mong Kok về ga Tsim Sha Tsui (3 ga)\, đi bộ 
@@ -2123,7 +2223,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-17-18@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261217T091500Z
 DTEND:20261217T103000Z
 SUMMARY:Đại lộ Ngôi Sao và bờ cảng Tsim Sha Tsui: ngắm hoàn
@@ -2141,7 +2242,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-17-19@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261217T103000Z
 DTEND:20261217T114500Z
 SUMMARY:Đi bộ khoảng 10 phút từ Đại lộ Ngôi Sao tới Vư
@@ -2163,7 +2265,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-17-20@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261217T114500Z
 DTEND:20261217T121500Z
 SUMMARY:Đi MTR từ Tsim Sha Tsui về ga Wan Chai (đổi tàu ở Admi
@@ -2179,7 +2282,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-17-21@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261217T121500Z
 DTEND:20261217T130000Z
 SUMMARY:Dạo phố Lee Tung chụp đèn Giáng sinh\, rồi đi bộ kh
@@ -2196,7 +2300,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-18-0@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261217T233000Z
 DTEND:20261217T234500Z
 SUMMARY:Đi taxi sang Tai Hang\, khoảng 3 km\, 10 phút\, tới quán B
@@ -2213,7 +2318,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-18-1@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261217T234500Z
 DTEND:20261218T003000Z
 SUMMARY:Ăn sáng ở Bỉnh Ký\, quán trà mái tôn lâu đời\, qu
@@ -2233,7 +2339,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-18-2@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261218T003000Z
 DTEND:20261218T004000Z
 SUMMARY:Đi taxi từ Tai Hang sang phố Kai Chiu\, Causeway Bay\, kho
@@ -2249,7 +2356,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-18-3@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261218T004000Z
 DTEND:20261218T010000Z
 SUMMARY:Chụp ảnh bức tường gạch mosaic “I ♥ Hong Kong” 
@@ -2266,7 +2374,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-18-4@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261218T010000Z
 DTEND:20261218T011500Z
 SUMMARY:Đi taxi về Wan Chai\, tới phố Wing Wo\, khoảng 2 km.
@@ -2280,7 +2389,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-18-5@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261218T011500Z
 DTEND:20261218T014000Z
 SUMMARY:Tiệm bánh Bakehouse Wan Chai\, số 14 phố Wing Wo.
@@ -2295,7 +2405,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-18-6@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261218T014000Z
 DTEND:20261218T020500Z
 SUMMARY:Đi bộ khoảng 3 phút sang phố Lee Tung: tiệm bánh The B
@@ -2312,7 +2423,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-18-7@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261218T020500Z
 DTEND:20261218T031500Z
 SUMMARY:Đi bộ khoảng 10 phút về khách sạn\, soạn đồ\, tr
@@ -2328,7 +2440,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-18-8@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261218T031500Z
 DTEND:20261218T041500Z
 SUMMARY:Đi bộ khoảng 10 phút tới quán ngỗng quay Cam Bài\, s
@@ -2348,7 +2461,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-18-9@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261218T041500Z
 DTEND:20261218T070000Z
 SUMMARY:Thời gian tự do ở Causeway Bay (đi bộ hoặc taxi 5 phú
@@ -2367,7 +2481,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-18-10@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261218T070000Z
 DTEND:20261218T072000Z
 SUMMARY:Về khách sạn Hopewell lấy vali.
@@ -2381,7 +2496,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-18-11@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261218T072000Z
 DTEND:20261218T081000Z
 SUMMARY:Đi taxi ra sân bay Hồng Kông\, nhà ga 1\, khoảng 35 km\, 
@@ -2398,7 +2514,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-18-12@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261218T081000Z
 DTEND:20261218T094500Z
 SUMMARY:Check-in chuyến VN595 ở quầy Vietnam Airlines\, nhà ga 1. 
@@ -2416,7 +2533,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:noel2026-18-13@ngminh244-dot.github.io
-DTSTAMP:20261208T135229Z
+DTSTAMP:20261211T132221Z
+SEQUENCE:2
 DTSTART:20261218T104500Z
 DTEND:20261218T132500Z
 SUMMARY:Bay chuyến VN595 của Vietnam Airlines từ Hồng Kông về 
