@@ -60,6 +60,9 @@ body.in-enter main.view.on,body.in-enter header.top{animation:inApp .5s ease-out
 </style>
 </head>
 <body>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Ảnh"><img alt=""><div class="lbb"><button type="button" class="del">Xoá ảnh</button><button type="button" class="cl">Đóng</button></div></div>
+<input type="file" id="phIn" accept="image/*" multiple hidden>
+
 <div id="intro" aria-hidden="true">
 <div class="in-snow"></div><div class="in-snow in-snow2"></div>
 <svg class="in-map" viewBox="0 0 320 320"><path class="in-route" d="M75 277 Q120 120 276 41 Q300 30 297 52 Q290 70 276 41 Q220 40 173 81 Q140 140 151 200 Q120 250 75 277" pathLength="1"/>
@@ -191,6 +194,30 @@ body.in-enter main.view.on,body.in-enter header.top{animation:inApp .5s ease-out
 .tn{margin-top:5px;font-size:12px;color:var(--soft);white-space:pre-line}
 .tn.ck{color:#8a4a00;background:#fff1c9;border-radius:8px;padding:5px 8px}
 .tl li.mv .tw{color:var(--soft);font-size:12.5px}.tl li.mv .tm{color:var(--soft);font-weight:600}
+
+.pastg{margin:0 0 12px;border:1px dashed #dccfd2;border-radius:22px;background:#f6efee}
+.pastg>summary{list-style:none;display:flex;align-items:center;gap:10px;padding:12px 14px;cursor:pointer;font-weight:700;font-size:13.5px;color:var(--soft);min-height:48px}
+.pastg>summary::-webkit-details-marker{display:none}
+.pastg>summary .chev{margin-left:auto}
+.pastg[open]>summary .chev{transform:rotate(180deg)}
+.pastg>.in{padding:0 8px 2px}
+.pastg .day,.pastg .fl{opacity:.75;box-shadow:none}
+.pastg .fl.past{opacity:.75}
+.tday{background:var(--berry)!important;color:#fff!important}
+.up{display:flex;gap:6px;margin-top:6px;flex-wrap:wrap;align-items:center}
+.up img{width:52px;height:52px;border-radius:10px;object-fit:cover;display:block}
+.up button.th{padding:0;border-radius:10px;overflow:hidden}
+.addp{display:inline-flex;align-items:center;gap:5px;border:1px dashed #d8c4ca;border-radius:10px;padding:4px 10px;font-size:12px;font-weight:600;color:var(--soft);min-height:32px;background:#fff}
+.up .addp.big{min-height:52px;padding:4px 12px}
+.myph{margin:14px 0 4px}.myph h4{margin:0 0 6px;font-size:13.5px}
+.myph .up img{width:76px;height:76px}
+.myph .up .addp.big{min-height:76px}
+#lb{position:fixed;inset:0;z-index:90;background:rgba(20,12,16,.94);display:none;flex-direction:column;align-items:center;justify-content:center;padding:20px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:78vh;border-radius:12px;object-fit:contain}
+#lb .lbb{display:flex;gap:10px;margin-top:16px}
+#lb .lbb button{min-height:44px;padding:0 18px;border-radius:999px;font-weight:700;font-size:14px;background:#fff;color:var(--ink)}
+#lb .lbb button.del{background:#c2304f;color:#fff}
 .pk{display:flex;gap:6px;margin-top:6px;flex-wrap:wrap}
 .pk button{display:flex;align-items:center;gap:6px;background:#f7f0f0;border-radius:10px;padding:3px 8px 3px 3px;font-size:12px;font-weight:600;min-height:32px}
 .pk img{width:26px;height:26px;border-radius:7px;object-fit:cover}
@@ -394,6 +421,30 @@ let city=st("city")||"all",view="lich",type="Tất cả";
 const placeIdx=D.places.filter(p=>p.img).map(p=>{const k=p.n.split(/[\s(·–]/).slice(0,3).join(" ");return [p,(p.zh||"").split(/[·(（]/)[0].trim(),p.n.split(" (")[0].split(" – ")[0].split(" · ")[0]]});
 function linked(it){const t=it.w+" "+it.f;const out=[];for(const [p,zh,vn] of placeIdx){if((zh.length>1&&t.includes(zh))||(vn.length>5&&t.includes(vn))){if(!out.includes(p))out.push(p)}}return out.slice(0,3)}
 
+
+/* ---------- ngày đã qua ---------- */
+const todayN=()=>+new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Shanghai"}).replace(/-/g,"");
+const dayN=d=>{const m=d.d.match(/(\d+)\/(\d+)/);return 20260000+(+m[2])*100+(+m[1])};
+
+/* ---------- ảnh của bạn (lưu trên máy, IndexedDB) ---------- */
+const PH=new Map();let phDB=null,phKey=null,lbCur=null;
+function phOpen(){if(phDB)return phDB;phDB=new Promise((ok,no)=>{try{const r=indexedDB.open("trip12-photos",1);r.onupgradeneeded=()=>{const s=r.result.createObjectStore("ph",{keyPath:"id",autoIncrement:true});s.createIndex("k","k")};r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)}catch(e){no(e)}});return phDB}
+async function phTx(mode,fn){const db=await phOpen();return new Promise((ok,no)=>{const t=db.transaction("ph",mode);const st=t.objectStore("ph");const r=fn(st);t.oncomplete=()=>ok(r&&r.result);t.onerror=()=>no(t.error)})}
+async function phLoad(){try{const all=await phTx("readonly",s=>s.getAll());PH.forEach(a=>a.forEach(x=>URL.revokeObjectURL(x.url)));PH.clear();(all||[]).sort((a,b)=>a.ts-b.ts).forEach(r=>{if(!PH.has(r.k))PH.set(r.k,[]);PH.get(r.k).push({id:r.id,url:URL.createObjectURL(r.blob)})})}catch(e){}}
+const pImg=p=>p.img||((PH.get("p:"+p.id)||[])[0]||{}).url||"";
+function phRow(k,big){const a=PH.get(k)||[];return `<div class="up">${a.map(x=>`<button type="button" class="th" data-ph="${x.id}" data-k="${esc(k)}" aria-label="Xem ảnh"><img src="${x.url}" alt=""></button>`).join("")}<button type="button" class="addp${big||a.length?" big":""}" data-add="${esc(k)}">📷 ${a.length?"Thêm":"Thêm ảnh"}</button></div>`}
+function shrink(file){return new Promise((ok,no)=>{const u=URL.createObjectURL(file),im=new Image();im.onload=()=>{const M=1600,r=Math.min(1,M/Math.max(im.naturalWidth,im.naturalHeight));const c=document.createElement("canvas");c.width=Math.round(im.naturalWidth*r);c.height=Math.round(im.naturalHeight*r);c.getContext("2d").drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);c.toBlob(b=>b?ok(b):no(),"image/jpeg",.82)};im.onerror=()=>{URL.revokeObjectURL(u);no()};im.src=u})}
+function phRefresh(){render();if($("sheet").classList.contains("on")&&curSheet)sheet(curSheet)}
+let curSheet=null;
+$("phIn").addEventListener("change",async e=>{const fs=[...e.target.files];e.target.value="";if(!phKey||!fs.length)return;let bad=0;
+ for(const f of fs){try{const b=await shrink(f);await phTx("readwrite",s=>s.add({k:phKey,blob:b,ts:Date.now()}))}catch(err){bad++}}
+ try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(err){}
+ await phLoad();phRefresh();if(bad)toast(bad+" ảnh không lưu được")});
+function toast(t){let el=$("tst");if(!el){el=document.createElement("div");el.id="tst";el.style.cssText="position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#35262d;color:#fff;padding:10px 16px;border-radius:999px;font-size:13px;z-index:95";document.body.appendChild(el)}el.textContent=t;el.style.display="block";clearTimeout(el._t);el._t=setTimeout(()=>el.style.display="none",2500)}
+function phClick(e){const a=e.target.closest("[data-add]");if(a){e.preventDefault();e.stopPropagation();phKey=a.dataset.add;$("phIn").click();return true}
+ const t=e.target.closest("[data-ph]");if(t){e.preventDefault();e.stopPropagation();lbCur=+t.dataset.ph;$("lb").querySelector("img").src=t.querySelector("img").src;$("lb").classList.add("on");$("lb").querySelector(".cl").focus();return true}return false}
+$("lb").addEventListener("click",async e=>{if(e.target.closest(".del")){if(!confirm("Xoá ảnh này?"))return;try{await phTx("readwrite",s=>s.delete(lbCur))}catch(err){}$("lb").classList.remove("on");await phLoad();phRefresh();return}if(e.target.closest(".cl")||e.target.id==="lb")$("lb").classList.remove("on")});
+
 /* ---------- city chips ---------- */
 function seg(){
  const opts=view==="lich"?CITY.filter(c=>c[0]!=="ybl"):CITY;
@@ -407,7 +458,9 @@ $("seg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)r
 const open=new Set(st("open")||[]);
 function days(){
  const list=D.days.filter(d=>city==="all"||dayCity(d.city)===city||(city==="hrb"&&d.city==="Yabuli"));
- $("days").innerHTML=list.map(d=>{
+ const td=todayN();
+ if(st("autoDay")!==td){const t=D.days.find(d=>dayN(d)===td);if(t){open.add(t.d);st("open",[...open])}st("autoDay",td)}
+ const card=d=>{
   const [wd,dt]=d.d.split(" ");const ck=dayCity(d.city),c=INK[ck];
   const it=d.items;const main=it.filter(x=>!/^(Đi taxi|Đi bộ|Đi xe|Đi MTR|Di chuyển|Đi tàu điện)/.test(x.w));
   const prev=main.slice(0,4).map(x=>x.w.split("\n")[0].replace(/\(.*?\)/g,"").split(/[:,.]/)[0].trim()).join(" · ");
@@ -415,13 +468,15 @@ function days(){
   const nck=it.filter(x=>/MỐC GIỜ/.test(x.n)).length;
   const rows=it.map(x=>{const mv=/^(Đi taxi|Đi bộ|Đi xe|Đi MTR|Di chuyển|Đi tàu điện)/.test(x.w);const ck=/MỐC|CHƯA/.test(x.n);const tt=x.t.match(/^(\S+)(?: – (\S+))?/);
    const ps=linked(x);
-   return `<li class="${mv?"mv":""}"><div class="tm">${esc(tt?tt[1]:x.t)}${tt&&tt[2]?`<em>– ${esc(tt[2])}</em>`:""}</div><div><div class="tw">${esc(x.w)}</div>${x.f?`<span class="tf">Ăn: ${esc(x.f)}</span>`:""}${x.n?`<div class="tn ${ck?"ck":""}">${esc(x.n)}</div>`:""}${ps.length?`<div class="pk">${ps.map(p=>`<button type="button" data-p="${p.id}"><img src="${p.img}" alt="" loading="lazy">${esc(p.n.split(" (")[0])}</button>`).join("")}</div>`:""}</div></li>`}).join("");
-  return `<details class="day" data-d="${esc(d.d)}" ${open.has(d.d)?"open":""}><summary><div class="stub" style="${pst(ck)}"><small>${esc(wd)}</small><b>${esc(dt.split("/")[0])}</b><small>tháng 12</small></div><div><div class="dh">${esc(VI[wd]||wd)} · ${esc(d.city)}</div><div class="dm">${esc(prev)}</div><div class="tags"><span class="tag" style="background:#f3eaea;color:#6e5a63">${it.length} mục · ${esc(it[0].t.split(" ")[0])}–${esc((it[it.length-1].t.split(" – ")[1]||it[it.length-1].t).split(" ")[0])}</span>${nck?`<span class="tag" style="background:#fff1c9;color:#8a4a00">${nck} mốc giờ</span>`:""}${flags.map(f=>`<span class="tag">${esc(f.toLowerCase().replace("chưa","Chưa"))}</span>`).join("")}</div></div><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><ul class="tl">${rows}</ul></details>`}).join("")||`<p class="empty">Không có ngày nào.</p>`;
+   return `<li class="${mv?"mv":""}"><div class="tm">${esc(tt?tt[1]:x.t)}${tt&&tt[2]?`<em>– ${esc(tt[2])}</em>`:""}</div><div><div class="tw">${esc(x.w)}</div>${x.f?`<span class="tf">Ăn: ${esc(x.f)}</span>`:""}${x.n?`<div class="tn ${ck?"ck":""}">${esc(x.n)}</div>`:""}${ps.length?`<div class="pk">${ps.map(p=>`<button type="button" data-p="${p.id}"><img src="${pImg(p)}" alt="" loading="lazy">${esc(p.n.split(" (")[0])}</button>`).join("")}</div>`:""}${phRow("i:"+d.d+"|"+x.t,false)}</div></li>`}).join("");
+  return `<details class="day" data-d="${esc(d.d)}" ${open.has(d.d)?"open":""}><summary><div class="stub" style="${pst(ck)}"><small>${esc(wd)}</small><b>${esc(dt.split("/")[0])}</b><small>tháng 12</small></div><div><div class="dh">${esc(VI[wd]||wd)} · ${esc(d.city)}</div><div class="dm">${esc(prev)}</div><div class="tags">${dayN(d)===td?`<span class="tag tday">Hôm nay</span>`:""}<span class="tag" style="background:#f3eaea;color:#6e5a63">${it.length} mục · ${esc(it[0].t.split(" ")[0])}–${esc((it[it.length-1].t.split(" – ")[1]||it[it.length-1].t).split(" ")[0])}</span>${nck?`<span class="tag" style="background:#fff1c9;color:#8a4a00">${nck} mốc giờ</span>`:""}${flags.map(f=>`<span class="tag">${esc(f.toLowerCase().replace("chưa","Chưa"))}</span>`).join("")}</div></div><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><ul class="tl">${rows}</ul></details>`};
+ const past=list.filter(d=>dayN(d)<td),next=list.filter(d=>dayN(d)>=td);
+ $("days").innerHTML=(past.length?`<details class="pastg" id="pastD" ${st("pastD")?"open":""}><summary>✓ Những ngày đã đi (${past.length} ngày) · bấm để xem lại<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="in">${past.map(card).join("")}</div></details>`:"")+(next.map(card).join("")||(past.length?`<p class="empty">Chuyến đi đã kết thúc.</p>`:`<p class="empty">Không có ngày nào.</p>`));
 }
-$("days").addEventListener("toggle",e=>{const d=e.target.closest(".day");if(!d)return;d.open?open.add(d.dataset.d):open.delete(d.dataset.d);st("open",[...open])},true);
-$("openAll").onclick=()=>{document.querySelectorAll(".day").forEach(d=>d.open=true)};
+$("days").addEventListener("toggle",e=>{if(e.target.id==="pastD"){st("pastD",e.target.open);return}const d=e.target.closest(".day");if(!d)return;d.open?open.add(d.dataset.d):open.delete(d.dataset.d);st("open",[...open])},true);
+$("openAll").onclick=()=>{document.querySelectorAll("#days > .day").forEach(d=>d.open=true)};
 $("closeAll").onclick=()=>{document.querySelectorAll(".day").forEach(d=>d.open=false)};
-$("days").addEventListener("click",e=>{const b=e.target.closest("[data-p]");if(b){e.preventDefault();sheet(b.dataset.p)}});
+$("days").addEventListener("click",e=>{if(phClick(e))return;const b=e.target.closest("[data-p]");if(b){e.preventDefault();sheet(b.dataset.p)}});
 
 /* ---------- places ---------- */
 const TYPES=["Tất cả","Có trong lịch","Ăn uống","Cafe/Ngọt","Chụp ảnh","Tham quan","Mua sắm","Trải nghiệm","Khách sạn"];
@@ -434,22 +489,22 @@ function places(){
  let L=D.places.filter(p=>city==="all"||p.c===city);
  if(type==="Có trong lịch")L=L.filter(p=>/^\S+ \d+\/12$/.test(p.d));else if(type!=="Tất cả")L=L.filter(p=>p.t===type);
  if(q)L=L.filter(p=>[p.n,p.zh,p.a,p.note,p.addr].join(" ").toLowerCase().includes(q));
- L.sort((a,b)=>(!!b.img)-(!!a.img));
- $("cnt").textContent=`${L.length} địa điểm · ${L.filter(p=>p.img).length} có ảnh`;
- $("grid").innerHTML=L.map(p=>`<button type="button" class="pc" data-p="${p.id}"><div class="ph">${p.img?`<img src="${p.img}" alt="${esc(p.n)}" loading="lazy">`:`<div class="ni" style="${pst(p.c)}">${esc(ini(p.n))}<small>Chưa có ảnh</small></div>`}<span class="bd">${esc(p.d)}</span></div><div class="pb"><b>${esc(p.n)}</b><span class="zh">${esc(p.zh)}</span><small>${esc(p.t)} · ${esc(p.a)}</small></div></button>`).join("")||`<p class="empty" style="grid-column:1/-1">Không tìm thấy địa điểm nào.</p>`;
+ L.sort((a,b)=>(!!pImg(b))-(!!pImg(a)));
+ $("cnt").textContent=`${L.length} địa điểm · ${L.filter(p=>pImg(p)).length} có ảnh`;
+ $("grid").innerHTML=L.map(p=>`<button type="button" class="pc" data-p="${p.id}"><div class="ph">${pImg(p)?`<img src="${pImg(p)}" alt="${esc(p.n)}" loading="lazy">`:`<div class="ni" style="${pst(p.c)}">${esc(ini(p.n))}<small>Chưa có ảnh</small></div>`}<span class="bd">${esc(p.d)}</span></div><div class="pb"><b>${esc(p.n)}</b><span class="zh">${esc(p.zh)}</span><small>${esc(p.t)} · ${esc(p.a)}</small></div></button>`).join("")||`<p class="empty" style="grid-column:1/-1">Không tìm thấy địa điểm nào.</p>`;
 }
 $("grid").addEventListener("click",e=>{const b=e.target.closest("[data-p]");if(b)sheet(b.dataset.p)});
 
 /* ---------- detail sheet ---------- */
 let lastFocus=null;
 function sheet(id){
- const p=D.places.find(x=>x.id===id);if(!p)return;lastFocus=document.activeElement;
+ const p=D.places.find(x=>x.id===id);if(!p)return;curSheet=id;if(!$("sheet").classList.contains("on"))lastFocus=document.activeElement;
  const zh=(p.zh||"").trim();
- $("sp").innerHTML=`${p.img?`<img class="big" src="${p.img}" alt="${esc(p.n)}">`:`<div class="noimg" style="${pst(p.c)}">${esc(ini(p.n))}</div>`}<button type="button" class="x" data-close aria-label="Đóng">×</button><div class="sb"><h3 id="sh-t">${esc(p.n)}</h3><div class="zz"><span class="zh">${esc(zh)}</span>${zh?`<button type="button" class="cp" data-copy="${esc(zh)}">Chép tên Trung</button>`:""}</div><dl class="kv"><dt>Ngày</dt><dd>${esc(p.d)}</dd><dt>Loại</dt><dd>${esc(p.t)} · ${esc(p.a)}</dd>${p.note?`<dt>Ghi chú</dt><dd>${esc(p.note)}</dd>`:""}${p.addr?`<dt>Địa chỉ</dt><dd><span class="zh">${esc(p.addr)}</span> <button type="button" class="cp" data-copy="${esc(p.addr)}">Chép</button></dd>`:""}${p.price?`<dt>Giá</dt><dd>${esc(p.price)}</dd>`:""}<dt>Tình trạng</dt><dd>${esc(p.st)}</dd></dl><a class="mapb" href="${mapUrl(p)}" target="_blank" rel="noopener" style="background:${p.c==="hk"?"#6f8ee0":"#2f9f95"}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>${p.c==="hk"?"Mở Google Maps":"Mở bản đồ Amap"}</a><p class="src">${p.img?"Ảnh cắt từ bài bạn đã gửi, có thể là ảnh cũ.":"Chưa có ảnh cho địa điểm này trong các bài bạn đã gửi."}</p></div>`;
+ $("sp").innerHTML=`${pImg(p)?`<img class="big" src="${pImg(p)}" alt="${esc(p.n)}">`:`<div class="noimg" style="${pst(p.c)}">${esc(ini(p.n))}</div>`}<button type="button" class="x" data-close aria-label="Đóng">×</button><div class="sb"><h3 id="sh-t">${esc(p.n)}</h3><div class="zz"><span class="zh">${esc(zh)}</span>${zh?`<button type="button" class="cp" data-copy="${esc(zh)}">Chép tên Trung</button>`:""}</div><dl class="kv"><dt>Ngày</dt><dd>${esc(p.d)}</dd><dt>Loại</dt><dd>${esc(p.t)} · ${esc(p.a)}</dd>${p.note?`<dt>Ghi chú</dt><dd>${esc(p.note)}</dd>`:""}${p.addr?`<dt>Địa chỉ</dt><dd><span class="zh">${esc(p.addr)}</span> <button type="button" class="cp" data-copy="${esc(p.addr)}">Chép</button></dd>`:""}${p.price?`<dt>Giá</dt><dd>${esc(p.price)}</dd>`:""}<dt>Tình trạng</dt><dd>${esc(p.st)}</dd></dl><div class="myph"><h4>Ảnh của bạn</h4>${phRow("p:"+p.id,true)}</div><a class="mapb" href="${mapUrl(p)}" target="_blank" rel="noopener" style="background:${p.c==="hk"?"#6f8ee0":"#2f9f95"}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>${p.c==="hk"?"Mở Google Maps":"Mở bản đồ Amap"}</a><p class="src">${p.img?"Ảnh bìa cắt từ bài bạn đã gửi, có thể là ảnh cũ.":"Chưa có ảnh bìa: ảnh đầu tiên bạn thêm sẽ làm ảnh bìa."} Ảnh bạn thêm chỉ lưu trên điện thoại này.</p></div>`;
  $("sheet").classList.add("on");$("sp").querySelector(".x").focus();
 }
-function closeSheet(){$("sheet").classList.remove("on");lastFocus&&lastFocus.focus()}
-$("sheet").addEventListener("click",async e=>{if(e.target.closest("[data-close]"))return closeSheet();const c=e.target.closest("[data-copy]");if(c){try{await navigator.clipboard.writeText(c.dataset.copy);c.textContent="Đã chép"}catch(err){c.textContent="Chép không được"}}});
+function closeSheet(){curSheet=null;$("sheet").classList.remove("on");lastFocus&&lastFocus.focus()}
+$("sheet").addEventListener("click",async e=>{if(phClick(e))return;if(e.target.closest("[data-close]"))return closeSheet();const c=e.target.closest("[data-copy]");if(c){try{await navigator.clipboard.writeText(c.dataset.copy);c.textContent="Đã chép"}catch(err){c.textContent="Chép không được"}}});
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&$("sheet").classList.contains("on"))closeSheet()});
 
 /* ---------- todo & checkpoints ---------- */
@@ -537,7 +592,7 @@ function flStat(f,now){
 let flT;
 function flights(){
  const now=Date.now();
- $("fll").innerHTML=FL.map(f=>{const s=flStat(f,now),ink=INK[f.k]||"#5e6b74",dep=Date.parse(f.dep),arr=f.arr?Date.parse(f.arr):0;
+ const fcard=f=>{const s=flStat(f,now),ink=INK[f.k]||"#5e6b74",dep=Date.parse(f.dep),arr=f.arr?Date.parse(f.arr):0;
   return `<section class="fl${s.past?" past":""}"><div class="fh"><div><div class="fn" style="color:${ink}">${esc(f.fn)}</div><div class="fd">${esc(f.d)} · ${esc(f.air)}</div></div><span class="badge" style="background:${s.bg};color:${s.c}">${esc(s.t)}</span></div>
   <div class="rt"><div class="ap"><b>${esc(f.from[0])}</b><span>${esc(f.from[1])}</span>${f.from[2]?`<small style="color:${ink}">${esc(f.from[2])}</small>`:""}<small>${hm(f.dep)} <span style="display:inline;font-weight:500;color:var(--soft)">${esc(f.lz[0])}</span></small></div>
   <div class="mid">${f.train?"🚄":"✈︎"}<br>${arr?dur(arr-dep):""}</div>
@@ -545,7 +600,11 @@ function flights(){
   ${s.p>0&&s.p<1?`<div class="bar"><i style="width:${s.p*100}%;background:${ink}"></i><em style="left:${s.p*100}%">${f.train?"🚄":"✈️"}</em></div>`:""}
   ${s.sub?`<div class="fd" style="font-weight:700;color:${s.c}">${esc(s.sub)}</div>`:""}
   <p class="nt">${esc(f.note)}</p>
-  <div class="acts"><a href="#" data-map="${f.fn}" style="background:${ink};color:#fff">Xem trên bản đồ</a>${f.live?`<a href="https://www.trip.com/flights/status-${f.fn.toLowerCase()}/" target="_blank" rel="noopener" style="background:${CP[f.k]||"#eee"};color:${ink}">Mở Trip.com</a>`:""}</div></section>`}).join("");
+  <div class="acts"><a href="#" data-map="${f.fn}" style="background:${ink};color:#fff">Xem trên bản đồ</a>${f.live?`<a href="https://www.trip.com/flights/status-${f.fn.toLowerCase()}/" target="_blank" rel="noopener" style="background:${CP[f.k]||"#eee"};color:${ink}">Mở Trip.com</a>`:""}</div></section>`};
+ const pf=FL.filter(f=>flStat(f,now).past),nf=FL.filter(f=>!flStat(f,now).past);
+ const wasOpen=$("pastF")?$("pastF").open:!!st("pastF");
+ $("fll").innerHTML=(pf.length?`<details class="pastg" id="pastF" ${wasOpen?"open":""}><summary>✓ Chuyến đã đi (${pf.length}) · bấm để xem lại<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="in">${pf.map(fcard).join("")}</div></details>`:"")+(nf.map(fcard).join("")||`<p class="empty">Đã đi hết các chuyến.</p>`);
+ const pg=$("pastF");if(pg)pg.addEventListener("toggle",()=>st("pastF",pg.open));
  $("fll").querySelectorAll("[data-map]").forEach(a=>a.onclick=e=>{e.preventDefault();flMap(FL.find(f=>f.fn===a.dataset.map))});
  clearInterval(flT);flT=setInterval(()=>{if(view==="fl")flights();else clearInterval(flT)},30000);
 }
@@ -625,7 +684,7 @@ function route(){
  seg();render();if(view==="cl"){todo();ms()}if(view==="tt")pack();if(view==="home")home();if(view==="wx")weather();if(view==="fl")flights();
  if(!(view==="lich"&&document.querySelector(".day[open]")&&history.state==="go"))window.scrollTo(0,0);
 }
-addEventListener("hashchange",route);route();
+addEventListener("hashchange",route);route();phLoad().then(()=>{if(PH.size)render()});
 $("fmx").onclick=()=>$("fmap").classList.remove("on");$("fmap").onclick=e=>{if(e.target.id==="fmap")$("fmap").classList.remove("on")};
 liveWx();addEventListener("online",()=>liveWx());document.addEventListener("visibilitychange",()=>{if(!document.hidden)liveWx()});
 }
